@@ -1,0 +1,35 @@
+You can use **alignment.sql** script or as an alternative a stored procedure **cstore_GetAlignment** for getting information on the Columnstore Indexes Column Segments Alignment.
+This technique guarantees that your queries agains Columnstore Structure will perform much better, by reading only those Segments that potentially contain interesting information.
+Segment Alignment is also being called as Segment Ordering, meaning that it is simply an operation of ordering Columnstore Indexes Segments on one particular column.
+
+***
+
+## Parameters:
+
+**@showPartitionStats** bit = 1			
+Shows alignment statistics based on the partition
+
+**@showUnsupportedSegments** bit = 1		
+Shows unsupported Segments in the result set
+
+**@tableName** nvarchar(256) = NULL		        
+Allows to show data filtered down to 1 particular table
+
+**@columnName** nvarchar(256) = NULL		
+Allows to show data filtered down to 1 particular column name, for example 
+
+**@columnId** int = NULL					
+Allows to filter one specific column Id
+
+***
+
+## Examples: 
+
+_exec dbo.cstore_GetAlignment @tableName = 'FactOnlineSales';_
+Will show data for all the columns and Segments of the FactOnlineSales table.
+
+_exec dbo.cstore_GetAlignment @tableName = 'FactOnlineSales', @columnName = 'UnitCost'_
+Will show Segments alignment for all partitions of the FactOnlineSales table related to the column UnitCost.
+
+_exec dbo.cstore_GetAlignment_
+Will show information about all tables with Columnstore Indexes in the current Database.
