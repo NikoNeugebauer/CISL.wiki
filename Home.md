@@ -8,11 +8,11 @@ At the moment, the CISL consists from 7 scripts, but soon (in 2015) I expect to 
 Every CISL script comes in 2 variants: a simple executable script & stored procedure.  
 Stored Procedures are here so that you can store them inside your database and use more commonly and include them into your own solutions.  
 
-CISL consists from the following scripts:  
-1. SQL Information (sqlserver_instance_info.sql) - Provides with the list of the known SQL Server versions that have bugfixes or improvements over your current version + lists currently enabled trace flags on the instance & session.  
-2. Suggested Tables (suggested_tables.sql) - Lists tables which potentially can be interesting for implementing Columnstore Indexes.  
-3. Row Groups (row_groups.sql) - Shows detailed information on the Columnstore Row Groups.  
-4. Alignment (alignment.sql) - Shows the alignment (ordering) between the different Columnstore Segments.  
-5. Fragmentation (fragmentation.sql) - Shows the different types of Columnstore Indexes Fragmentation.  
-6. Dictionaries (dictionaries.sql) - Shows detailed information about the Columnstore Dictionaries.  
-7. Memory (memory.sql) - Shows the content of the Columnstore Object Pool.
+**CISL** consists from the following scripts:  
+1. [SQL Info](https://github.com/NikoNeugebauer/CISL/wiki/SQL-Info) (sqlserver_instance_info.sql) - Provides with the list of the known SQL Server versions that have bugfixes or improvements over your current version + lists currently enabled trace flags on the instance & session.  
+2. [Suggested Tables](https://github.com/NikoNeugebauer/CISL/wiki/Suggested-Tables) (suggested_tables.sql) - Lists tables which potentially can be interesting for implementing Columnstore Indexes.  
+3. [Row Groups](https://github.com/NikoNeugebauer/CISL/wiki/Row-Groups) (row_groups.sql) - Shows detailed information on the Columnstore Row Groups.  
+4. [Segment Alignment](https://github.com/NikoNeugebauer/CISL/wiki/Segment-Alignment) (alignment.sql) - Shows the alignment (ordering) between the different Columnstore Segments.  
+5. [Fragmentation](https://github.com/NikoNeugebauer/CISL/wiki/Fragmentation) (fragmentation.sql) - Shows the different types of Columnstore Indexes Fragmentation.  
+6. [Dictionaries](https://github.com/NikoNeugebauer/CISL/wiki/Dictionaries-Analysis) (dictionaries.sql) - Shows detailed information about the Columnstore Dictionaries.  
+7. [Memory](https://github.com/NikoNeugebauer/CISL/wiki/Memory) (memory.sql) - Shows the content of the Columnstore Object Pool.
