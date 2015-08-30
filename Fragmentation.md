@@ -1,0 +1,1 @@
+Shows the different types of Columnstore Indexes Fragmentation.
