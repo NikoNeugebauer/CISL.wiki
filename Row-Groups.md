@@ -1,0 +1,1 @@
+Shows detailed information on the Columnstore Row Groups.
