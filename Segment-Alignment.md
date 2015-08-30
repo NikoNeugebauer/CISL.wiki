@@ -16,7 +16,7 @@ Shows unsupported Segments in the result set
 Allows to show data filtered down to 1 particular table
 
 **@columnName** _nvarchar(256)_ = NULL		
-Allows to show data filtered down to 1 particular column name, for example 
+Allows to show data filtered down to 1 particular column name.
 
 **@columnId** _int_ = NULL					
 Allows to filter one specific column Id
