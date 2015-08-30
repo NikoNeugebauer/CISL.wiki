@@ -1,0 +1,1 @@
+Lists tables which potentially can be interesting for implementing Columnstore Indexes.
