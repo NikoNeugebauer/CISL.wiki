@@ -1,0 +1,1 @@
+Shows the content of the Columnstore Object Pool.
