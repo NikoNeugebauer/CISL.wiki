@@ -1,4 +1,4 @@
-Welcome to **CISL** - Columnstore Indexes Scripts Library for SQL Server.
+![CISL](http://www.nikoport.com/wp-content/uploads/2015/07/CISL-logo-300x108.png)Welcome to **CISL** - Columnstore Indexes Scripts Library for SQL Server.
 
 The library is launched with the very first release on 1st of September 2015.
 The first release is targeting SQL Server 2014 only, but in the following months I am expecting to launch SQL Server 2012 & SQL Server 2016 compatible version.  
