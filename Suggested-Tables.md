@@ -1,4 +1,4 @@
-You can use *suggested_tables.sql** script or as an alternative a stored procedure **cstore_GetSuggestedTables** for listing tables which potentially can be interesting for implementing Columnstore Indexes.
+You can use **suggested_tables.sql** script or as an alternative a stored procedure **cstore_GetSuggestedTables** for listing tables which potentially can be interesting for implementing Columnstore Indexes.
 
 The script scans through all available tables in the current database and analyses them for being compatible with possible types of Columnstore Indexes (Clustered & Nonclustered) and returns information on them.
 
