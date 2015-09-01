@@ -32,7 +32,7 @@ Shows only those Rowstore tables that can already get Columnstore Index without 
 **@showUnsupportedColumnsDetails** _bit_ = 0						
 Shows a list of all Unsupported from the listed tables.
 
-**@showTSQLDropCommands** _bit_ = 0								
+**@showTSQLCommandsBeta** _bit_ = 0								
 Shows a list with Commands for dropping the objects that prevent Columnstore Index creation.
 
 **@columnstoreIndexTypeForTSQL** _varchar(20)_ = 'Clustered'		
@@ -41,4 +41,3 @@ Allows to define the type of Columnstore Index to be created eith possible value
 ***
 
 ## Examples: 
-
