@@ -2,7 +2,7 @@
 Welcome to **CISL** - Columnstore Indexes Scripts Library for SQL Server.
 
 The library is launched with the very first release on 1st of September 2015.
-The first release is targeting SQL Server 2014 only, but in the following months I am expecting to launch SQL Server 2012 & SQL Server 2016 compatible version.  
+The current release is targeting SQL Server 2012, 2014, 2016 and Azure SQLDatabase.  
 If you are willing to contribute, please do not be shy.
 
 At the moment, the CISL consists from 7 scripts, but soon (in 2015) I expect to expand this library with more complex stuff such as maintenance solution.  
